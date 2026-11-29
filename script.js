@@ -13,13 +13,14 @@ window.addEventListener("scroll", () => {
 
 
 const menu = document.getElementById("menu");
-const odkazy = document.getElementById("navbarodkazy");
+const odkazy = document.querySelectorAll(".navbarodkazy"); // Použijeme querySelectorAll
 
 menu.addEventListener("click", () => {
-  odkazy.classList.toggle("active");
+  // Projdeme všechny nalezené kontejnery a přepneme jim třídu active
+  odkazy.forEach(blok => blok.classList.toggle("active"));
   
-  // Změna textu podle toho, jestli je menu aktivní
-  if (odkazy.classList.contains("active")) {
+  // Změna textu podle stavu menu
+  if (document.querySelector(".navbarodkazy.active")) {
     menu.textContent = "Zavřít";
   } else {
     menu.textContent = "Menu";
