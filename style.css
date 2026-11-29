@@ -202,7 +202,7 @@ strong {
 
 .footer {
     width: 100%;
-    min-height: 150px;
+    height: fit-content;
 }
 
 a {
@@ -223,7 +223,6 @@ a {
   margin-top: 35px;
   align-items: flex-end;
 }
-
 
 
 
@@ -286,7 +285,7 @@ padding-top: 28px;
   color: #ffffff;  
   display: flex;
   gap: 10px;
-  margin-left: 30px;
+  margin-left: 50px;
   transition: 0.3s ease-in-out; 
 }
 
@@ -342,7 +341,7 @@ padding-top: 28px;
 
 
 .cta {
-  margin: 80px 30px;
+  margin: 80px 45px;
 }
 
 @media only screen and (max-width: 830px) {
@@ -355,11 +354,6 @@ padding-top: 28px;
 
 
 
-@media only screen and (max-width: 690px) {
-  .info {
-    display: none;
-  }
-}
 
 
 @media only screen and (max-width: 770px) {
@@ -416,4 +410,35 @@ padding-top: 28px;
     transform: translateY(40px);
     transition: opacity 0s ease, transform 2s ease;
   }
+}
+
+.footer-obsah {
+    width: 100%;
+    min-height: 150px;
+    margin: 0;
+
+}
+
+@media only screen and (max-width: 770px) {
+  .footer {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .footertext {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5vh;
+    margin-bottom: 6vh;
+  }
+
+  .odkaz {
+    margin-left: 30px;
+  }
+
+  .info  {
+    margin-left: 30px;
+  }
+ 
 }
