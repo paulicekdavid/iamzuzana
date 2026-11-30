@@ -1,5 +1,5 @@
 const navbar = document.querySelector(".navbar");
-const heroContainer = document.querySelector(".hero-img");
+const heroContainer = document.querySelector(".profile-hero");
 
 window.addEventListener("scroll", () => {
   const heroHeight = heroContainer.offsetHeight;

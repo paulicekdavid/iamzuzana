@@ -136,44 +136,6 @@
   }
 </style>
 
-<div id="cookie-card">
-  <p>
-    Kliknutím na „Souhlasím“ souhlasíš s ukládáním souborů cookie do tvého zařízení za účelem zlepšení navigace na webu, analýzy jeho využívání a podpory mých marketingových aktivit.
-  </p>
-  <div class="cookie-buttons">
-    <button class="cookie-btn cookie-btn-accept" onclick="handleCookieConsent('accepted')">Souhlasím</button>
-    <button class="cookie-btn cookie-btn-decline" onclick="handleCookieConsent('declined')">Odmítnout</button>
-  </div>
-</div>
-
-<script>
-  // VLOŽ SVÉ ID Z CLARITY
-  const CLARITY_ID = "TVOJE_CLARITY_ID";
-
-  function loadClarity() {
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://clarity.ms"+i;
-        y=l.getElementsByTagName(r);y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", CLARITY_ID);
-  }
-
-  function handleCookieConsent(choice) {
-    localStorage.setItem("cookie_consent", choice);
-    document.getElementById("cookie-card").style.display = "none";
-    if (choice === "accepted") {
-      loadClarity();
-    }
-  }
-
-  const savedConsent = localStorage.getItem("cookie_consent");
-  if (savedConsent === "accepted") {
-    loadClarity();
-  } else if (!savedConsent) {
-    document.getElementById("cookie-card").style.display = "block";
-  }
-</script>
-
 
 <script type="application/ld+json">
 {
