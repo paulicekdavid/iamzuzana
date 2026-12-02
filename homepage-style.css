@@ -9,6 +9,7 @@ p {
   font-family: "Switzer", sans-serif; 
   font-weight: 450;
   font-size: 16px;
+  margin: 0;
 }
 
 
@@ -225,7 +226,7 @@ h1, .h2-hero {
 
 /* Samotné nadpisy zůstanou řádkové, aby navazovaly v jedné větě */
 .seo-heading h1,
-.seo-heading h2 {
+.seo-heading p {
   display: inline;
   font-family: "Switzer", sans-serif;
   font-weight: 450;
