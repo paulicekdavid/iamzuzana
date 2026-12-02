@@ -1,0 +1,149 @@
+h1 {
+  font-family: "roc-grotesk-wide", sans-serif;
+  font-weight: 900;
+  font-size: 30px;
+  color: #ffffff;
+  margin: 0;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-end; 
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+
+
+h2 {
+  font-family: "roc-grotesk-wide", sans-serif;
+  font-weight: 900;
+  font-size: 30px;
+  color: #ffffff;
+  margin: 0;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-end; 
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+
+
+
+p {
+  all: unset;
+  color: #ffffff;
+  font-family: "Switzer", sans-serif; 
+  font-weight: 450;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+  margin-bottom: 50px;
+}
+
+
+
+.about {
+    height: 100vh;
+    padding: 0px 45px;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    padding-right: 10vw;
+}
+
+.about-obsah {
+    max-width: 700px;
+}
+
+
+.about-img {
+    height: 30vw;
+    border-radius: 10px;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    margin: 0;
+    padding: 0 30px;
+    padding-top: 150px;
+    height: fit-content;
+    gap: 6vh;
+  }
+
+  .about-img {
+    height: 110vw;
+  }
+  }
+
+
+
+
+
+
+
+
+  
+h2 {
+  font-family: "roc-grotesk-wide", sans-serif;
+  font-weight: 900;
+  font-size: 30px;
+  color: #ffffff;
+  margin: 0;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-end; 
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+
+
+@media (max-width: 770px) {
+  .profile-content {
+    flex-direction: column;
+    margin-top: 25px;
+    height: fit-content;
+    justify-content: center;
+  }
+  
+  .profile-image-container {
+    width: 98%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .profile-logo-container {
+    position: unset;
+    margin-top: 80px;
+    width: 100%;
+  }
+
+  .profile-hero {
+    height: fit-content;
+    padding: 0px 14px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+
+  .profile-text {
+    display: flex;
+    margin: 0;
+    width: 98%;
+  }
+
+  .profile-logo {
+    display: none;
+  }
+
+
+}

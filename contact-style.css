@@ -309,3 +309,63 @@ input::placeholder {
     opacity: 1;
     transform: translateY(0);
 }
+
+
+
+h2 {
+  font-family: "roc-grotesk-wide", sans-serif;
+  font-weight: 900;
+  font-size: 30px;
+  color: #ffffff;
+  margin: 0;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-end; 
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+
+
+@media (max-width: 770px) {
+  .profile-content {
+    flex-direction: column;
+    margin-top: 25px;
+    height: fit-content;
+    justify-content: center;
+  }
+  
+  .profile-image-container {
+    width: 98%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .profile-logo-container {
+    position: unset;
+    margin-top: 80px;
+    width: 100%;
+  }
+
+  .profile-hero {
+    height: fit-content;
+    padding: 0px 14px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+
+  .profile-text {
+    display: flex;
+    margin: 0;
+    width: 98%;
+  }
+
+  .profile-logo {
+    display: none;
+  }
+
+
+}
