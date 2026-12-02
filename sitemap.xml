@@ -1,26 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap.xml">
-  
-  <!-- Hlavní stránka -->
+<urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://iamzuzana.cz/</loc>
+    <loc>https://iamzuzana.cz</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-
-  <!-- Kontaktní stránka -->
   <url>
-    <loc>https://iamzuzana.cz/kontakt.html</loc>
+    <loc>https://iamzuzana.czkontakt.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-
   <url>
-    <loc>https://iamzuzana.cz/o-mne.html</loc>
+    <loc>https://iamzuzana.czo-mne.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-
 </urlset>
