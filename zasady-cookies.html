@@ -271,13 +271,20 @@ transition: opacity 0.7s ease, transform 0.7s ease;
     /* --- MOBILNÍ VERZE (pro displeje do 770px) --- */
     @media only screen and (max-width: 770px) {
         .policy-section {
-            margin: 40px auto 80px auto; /* Na mobilu vycentrujeme a zrušíme velké boční odsazení */
+            margin: 150px auto 80px auto; /* Na mobilu vycentrujeme a zrušíme velké boční odsazení */
             padding: 0 20px; /* Stejné okraje vlevo i vpravo, aby text nepadal na okraj */
+            max-width: 100vw;
         }
         
         .policy-section h1 {
-            font-size: 32px; /* Zmenšíme hlavní nadpis, aby na mobilu neutíkal z obrazovky */
+            font-size: 26px; /* Zmenšíme hlavní nadpis, aby na mobilu neutíkal z obrazovky */
         }
+
+        .policy-section h2 {
+        font-size: 22px;
+      }
+
+
     }
 </style>
 
