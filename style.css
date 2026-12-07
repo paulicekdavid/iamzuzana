@@ -454,7 +454,7 @@ padding-top: 28px;
 .footer {
   width: 100%;
   background-color: #3BCC8B;
-  padding-bottom: 60px; /* Víc místa dole na desktopu */
+  padding-bottom: 30px; /* Víc místa dole na desktopu */
   display: flex;
   flex-direction: column;
 }
@@ -472,7 +472,7 @@ padding-top: 28px;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  align-items: flex-end; /* na desktopu zarovná obsah dolů k logu */
+  align-items: center;
   padding: 0 30px;
 }
 

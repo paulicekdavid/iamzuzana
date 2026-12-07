@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Osobní fitness trenér z Hradce Králové. Domluv si úvodní trénink v Extrifit Gym. | Zuzana Paulíčková | Osobní fitness trenér z Hradce Králové.">
+
+    <title>Zuzana Paulíčková | Osobní fitness trenér pro ženy Hradec Králové</title>
+    
+    <link rel="canonical" href="https://iamzuzana.cz/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://iamzuzana.cz/">
+    <meta property="og:title" content="Osobní fitness trenér pro ženy - Hradec Králové - iamzuzana">
+    <meta property="og:description" content="Pomáhám ženám cítit se spokojeně a sebevědomě ve svém těle. Věřím, že láska k tělu a zdraví může jít ruku v ruce se sílou, energií a ženskostí.">
+    <meta property="og:image" content="https://iamzuzana.cz/IMG_9701.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://iamzuzana.cz/">
+    <meta property="twitter:title" content="Osobní fitness trenér pro ženy - Hradec Králové | iamzuzana">
+    <meta property="twitter:description" content="Pomáhám ženám cítit se spokojeně a sebevědomě ve svém těle. Individuální tréninky v Hradci Králové zaměřené na kondici a sílu.">
+    <meta property="twitter:image" content="https://iamzuzana.cz/IMG_9676.jpg">
+    
+    
+    
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="hMQZXEIBZhNaZma1ujudWQ" async></script>
+
+
+
+    <link rel="icon" href="iamzuzana-favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/iamzuzana-favicon-apple-touch-icon.png">
+    <link rel="shortcut icon" href="iamzuzana-favicon.ico">
+
+
+
+    <link rel="stylesheet" href="homepage-style.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://use.typekit.net/uzz0bni.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ 
+
+
+<script src="script.js" defer></script>
+
+
+<style>
+  #cookie-card {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 99999;
+    width: calc(100% - 40px);
+    max-width: 580px;
+
+    background-color: #3BCC8B;
+    border: 1.5px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+    font-family: "Switzer", sans-serif;
+    box-sizing: border-box;
+
+    opacity: 0;
+transform: translateY(25px);
+transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  #cookie-card .cookie-inner {
+    padding: 15px 28px 15px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  #cookie-card p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #ffffff;
+    text-align: left;
+  }
+
+  #cookie-card .cookie-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+  }
+
+  /* Tlačítko Souhlasím (vlevo, pilulka s bílým rámečkem) */
+  #cookie-card .cookie-btn-accept {
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-family: "Switzer", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1;
+    background-color: #3BCC8B;
+    color: #ffffff;
+    border: 1.5px solid #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    white-space: nowrap;
+  }
+
+  #cookie-card .cookie-btn-accept:hover {
+    opacity: 0.75;
+  }
+
+  /* Tlačítko Odmítnout (vpravo, bílý podtržený text) */
+  #cookie-card .cookie-btn-decline {
+    background: transparent;
+    border: none;
+    padding: 8px 0;
+    font-family: "Switzer", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+    white-space: nowrap;
+  }
+
+  #cookie-card .cookie-btn-decline:hover {
+    opacity: 0.75;
+  }
+
+  /* Mobilní zobrazení */
+  @media (max-width: 580px) {
+    #cookie-card {
+      bottom: 16px;
+      left: 16px;
+      width: calc(100% - 32px);
+      border-radius: 16px;
+    }
+
+    #cookie-card .cookie-inner {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 18px;
+      gap: 16px;
+    }
+
+    #cookie-card .cookie-buttons {
+      width: 100%;
+      justify-content: flex-start;
+      gap: 24px;
+    }
+
+    #cookie-card .cookie-btn-accept {
+      padding: 13px 24px;
+    }
+  }
+
+  #cookie-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+  #cookie-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+</style>
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "Zuzana Paulíčková - Osobní fitness trenér pro ženy",
+  "image": "https://iamzuzana.cz/IMG_9701.jpg",
+  "url": "https://iamzuzana.cz/",
+  "email": "zuzana.paulickova@seznam.cz",
+  "telephone": "+420774515455",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Resslova 768/11 (Extrifit Gym)",
+    "addressLocality": "Hradec Králové",
+    "postalCode": "500 02",
+    "addressCountry": "CZ"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 50.2131,
+    "longitude": 15.8364
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "07:00",
+    "closes": "21:00"
+  },
+  "sameAs": [
+    "https://www.instagram.com/i.am.zuzana/",
+    "https://www.firmy.cz/detail/13979874-zuzana-paulickova-osobni-fitness-trener-hradec-kralove.html",
+    "https://share.google/32pikf8h05tYGmkLe"
+  ],
+  "description": "Osobní fitness tréninky pro ženy v Hradci Králové zaměřené na silový trénink, hubnutí, zlepšení kondice, jídelníčky a zdravé sebevědomí."
+}
+</script>
+
+
+<style>
+    /* Výchozí styl pro počítače (desktop) */
+    .policy-section {
+        max-width: 750px;
+        margin: 60px 0 120px 8%; /* Odsazení zleva na velkém monitoru */
+        padding: 0 20px;
+        font-family: "Switzer", sans-serif;
+        color: #ffffff;
+        line-height: 1.7;
+        text-align: left;
+        margin-top: 20vh;
+        max-width: 45vw;
+    }
+
+    .policy-section h1 {
+        font-size: 35px;
+        margin-bottom: 16px;
+        font-family: "roc-grotesk-wide", sans-serif;
+        text-transform: uppercase;
+        font-weight: 900;
+        line-height: 1.1;
+    }
+
+    .policy-section h2 {
+        font-size: 26px;
+        margin-top: 56px;
+        margin-bottom: 16px;
+        font-weight: 800;
+    }
+
+    .policy-section p {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .policy-section ul {
+        margin-bottom: 20px;
+        padding-left: 20px;
+        text-align: left;
+    }
+
+    .policy-section li {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    /* --- MOBILNÍ VERZE (pro displeje do 770px) --- */
+    @media only screen and (max-width: 770px) {
+        .policy-section {
+            margin: 40px auto 80px auto; /* Na mobilu vycentrujeme a zrušíme velké boční odsazení */
+            padding: 0 20px; /* Stejné okraje vlevo i vpravo, aby text nepadal na okraj */
+        }
+        
+        .policy-section h1 {
+            font-size: 32px; /* Zmenšíme hlavní nadpis, aby na mobilu neutíkal z obrazovky */
+        }
+    }
+</style>
+
+</head>
+
+
+
+<body class="homepage">
+
+    <nav class="navbar">
+        
+        <div>
+            <a href="https://iamzuzana.cz/">
+                <img src="logomark_web.svg" alt="logo" id="logo">
+            </a>
+
+        <div class="navbarodkazy">
+            <a class="navbar-text" href="kontakt.html">Kontakt</a>
+            <a class="navbar-text" href="https://iamzuzana.cz/">Domů</a>
+        </div>
+       
+
+
+
+           <span id="menu" class="menu-text">Menu</span>
+           
+        </div>
+
+
+        <div class="navbarpruh"></div>    
+
+    </nav> 
+
+
+
+
+
+    
+
+    <!-- Hlavní obsah stránky se zásadami -->
+<main class="policy-section">
+    <h1>Zásady používání <br> souborů cookie</h1>
+    
+    <p>Poslední aktualizace: 7. prosince 2026</p>
+    
+    <p>Tyto zásady vysvětlují, jakým způsobem na webových stránkách <strong>iamzuzana.cz</strong> používám soubory cookie a obdobné technologie.</p>
+
+    <h2>1. Kdo jsem</h2>
+    <p><strong>Osobní fitness trenér pro ženy:</strong> Zuzana Paulíčková<br>
+    Místo působení: Extrifit Gym, Resslova, Hradec Králové<br>
+    E-mail: <a href="mailto:zuzana.paulickova@seznam.cz" style="color: inherit; text-decoration: underline;">zuzana.paulickova@seznam.cz</a></p>
+
+    <h2>2. Co jsou soubory cookie?</h2>
+    <p>Soubory cookie jsou malé textové soubory, které se při návštěvě webu ukládají do vašeho zařízení (počítač, tablet, telefon).</p>
+    <p>Pomáhají tomu, aby web správně fungoval, zvyšují uživatelský komfort a umožňují mi měřit návštěvnost.</p>
+
+    <h2>3. Jak používám cookies</h2>
+    <p>Cookies používám k těmto účelům:</p>
+    <ul>
+        <li>Zajištění správného fungování webu</li>
+        <li>Analýza návštěvnosti a chování návštěvnic (pomocí Microsoft Clarity)</li>
+        <li>Zapamatování vašich preferencí ohledně souhlasu s cookies</li>
+    </ul>
+
+    <h2>4. Typy cookies, které používám</h2>
+    <p><strong>Nezbytné cookies:</strong><br>
+    Jsou nutné pro to, aby web vůbec fungoval (např. uložení vašeho výběru v cookie liště). Bez nich by web neplnil základní funkce.</p>
+    
+    <p><strong>Statistické cookies (Microsoft Clarity):</strong><br>
+    Pomáhají mi anonymně sledovat, jak návštěvnice web používají (např. které stránky navštěvují nejčastěji), abych mohla obsah a přehlednost webu neustále vylepšovat.</p>
+
+    <h2>5. Právní základ pro zpracování</h2>
+    <p>Zpracování údajů prostřednictvím cookies probíhá na základě:</p>
+    <ul>
+        <li><strong>Vašeho souhlasu</strong> – u analytických cookies (kliknutím na „Souhlasím“ v cookie liště). Souhlas můžete kdykoliv odvolat.</li>
+        <li><strong>Oprávněného zájmu</strong> – u nezbytných technických cookies, které web vyžaduje ke svému provozu.</li>
+    </ul>
+
+    <h2>6. Správa a mazání cookies</h2>
+    <p>Používání cookies můžete ve svém prohlížeči kdykoliv zablokovat nebo již uložené cookies smazat. Návody pro nejčastější prohlížeče:</p>
+    <ul>
+        <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" style="color: inherit; text-decoration: underline;">Google Chrome</a></li>
+        <li><a href="https://support.apple.com/guide/safari/manage-cookies-and-website-data-sfri11471/mac" target="_blank" style="color: inherit; text-decoration: underline;">Safari</a></li>
+        <li><a href="https://support.mozilla.org/cs/kb/povoleni-zakazani-cookies" target="_blank" style="color: inherit; text-decoration: underline;">Mozilla Firefox</a></li>
+    </ul>
+    <p>Vezměte prosím na vědomí, že vypnutí nezbytných cookies může omezit funkčnost webu.</p>
+
+    <h2>7. Změny těchto zásad</h2>
+    <p>Tyto zásady mohu průběžně aktualizovat. Aktuální verze je vždy zveřejněna na této stránce.</p>
+
+    <h2>8. Kontakt</h2>
+    <p>Máte-li jakékoliv dotazy ohledně cookies nebo ochrany soukromí, můžete mě kontaktovat na e-mailu: <a href="mailto:zuzana.paulickova@seznam.cz" style="color: inherit; text-decoration: underline;">zuzana.paulickova@seznam.cz</a>.</p>
+</main>
+
+
+
+
+
+
+<div class="footer">
+    <!-- 1. První je pruh2 -->
+    <div class="pruh2"></div>
+
+    <div class="footer-obsah">
+        <!-- 2. Text s info -->
+        <div class="footertext">
+            <div class="info">
+  <address>
+    <strong>Osobní fitness trenér pro ženy</strong><br>
+    <span>Zuzana Paulíčková</span><br>
+    <a href="tel:+420774515455">+420 774 515 455</a><br>
+    <a href="mailto:zuzana.paulickova@seznam.cz">zuzana.paulickova@seznam.cz</a><br>
+    <span>Extrifit Gym, Resslova 768/11</span>,<br>
+    <span>500 02 Hradec Králové</span>
+  </address>
+            </div>
+
+            <!-- 3. Text s instagram a kontakt -->
+            <div class="odkazy">
+
+                <div class="odkaz">
+                    <div><img src="sipka_1.svg" alt="šipka" class="sipka"></div>
+                    <div><a target="_blank" href="https://www.instagram.com/i.am.zuzana/">Instagram</a></div>
+                </div>
+
+                <div class="odkaz">
+                    <div><img src="sipka_1.svg" alt="šipka" class="sipka"></div>
+                    <div><a href="kontakt.html">Kontakt</a></div>
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <!-- 4. Logo (použijeme třídy pro přepínání desktop/mobil) -->
+        <img src="iamzuzana logo variant 2.svg" alt="logo" id="logo2" class="logo-desktop">
+        <img src="logotyp_iamzuzana2.svg" alt="logo" class="logo-mobile">
+    </div>
+</div>
+
+   
+
+<div id="cookie-card" style="display: none;">
+  <div class="cookie-inner">
+    <p>Tento web používá soubory cookie. Více informací najdeš v <a href="zasady-cookies.html" style="color: #ffffff; text-decoration: underline;">zásadách ochrany osobních údajů</a>.</p>
+    <div class="cookie-buttons">
+      <button type="button" class="cookie-btn cookie-btn-accept" onclick="handleCookieConsent('accepted')">Souhlasím</button>
+      <button type="button" class="cookie-btn cookie-btn-decline" onclick="handleCookieConsent('declined')">Odmítnout</button>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript">
+  function startClarity() {
+    if (window.clarityStarted) return;
+    window.clarityStarted = true;
+
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zkt1g5xoyh");
+
+    window.clarity('consentv2', {
+      ad_Storage: "denied",
+      analytics_Storage: "granted"
+    });
+  }
+
+  function handleCookieConsent(choice) {
+    localStorage.setItem("cookie_consent", choice);
+    document.getElementById("cookie-card").style.display = "none";
+    if (choice === "accepted") {
+      startClarity();
+    }
+  }
+
+  const userConsent = localStorage.getItem("cookie_consent");
+  if (userConsent === "accepted") {
+    startClarity();
+} else if (!userConsent) {
+    setTimeout(() => {
+      const card = document.getElementById("cookie-card");
+      card.style.display = "block";
+      setTimeout(() => card.classList.add("show"), 20);
+    }, 1000);
+  }
+</script>
+
+
+
+</body>
+</html>

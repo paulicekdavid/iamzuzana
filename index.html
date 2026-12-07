@@ -62,6 +62,10 @@
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
     font-family: "Switzer", sans-serif;
     box-sizing: border-box;
+
+    opacity: 0;
+transform: translateY(25px);
+transition: opacity 0.7s ease, transform 0.7s ease;
   }
 
   #cookie-card .cookie-inner {
@@ -154,6 +158,19 @@
       padding: 13px 24px;
     }
   }
+
+  #cookie-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+  #cookie-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
 </style>
 
 
@@ -437,8 +454,8 @@ Zuzka je super trenérka ! Její cvičení pro mě není jen o pohybu, svalech a
     <span>Zuzana Paulíčková</span><br>
     <a href="tel:+420774515455">+420 774 515 455</a><br>
     <a href="mailto:zuzana.paulickova@seznam.cz">zuzana.paulickova@seznam.cz</a><br>
-    <span>Extrifit Gym, Resslova 768/11</span>,<br>
-    <span>500 02 Hradec Králové</span>
+    <span>Extrifit Gym, Resslova, Hradec Králové</span><br>
+    <span>© 2026 Zuzana Paulíčková</span>
   </address>
             </div>
 
@@ -470,7 +487,7 @@ Zuzka je super trenérka ! Její cvičení pro mě není jen o pohybu, svalech a
 
 <div id="cookie-card" style="display: none;">
   <div class="cookie-inner">
-    <p>Tento web používá soubory cookie</p>
+    <p>Tento web používá soubory cookie. Více informací najdeš v <a href="zasady-cookies.html" style="color: #ffffff; text-decoration: underline;">zásadách ochrany osobních údajů</a>.</p>
     <div class="cookie-buttons">
       <button type="button" class="cookie-btn cookie-btn-accept" onclick="handleCookieConsent('accepted')">Souhlasím</button>
       <button type="button" class="cookie-btn cookie-btn-decline" onclick="handleCookieConsent('declined')">Odmítnout</button>
@@ -506,8 +523,12 @@ Zuzka je super trenérka ! Její cvičení pro mě není jen o pohybu, svalech a
   const userConsent = localStorage.getItem("cookie_consent");
   if (userConsent === "accepted") {
     startClarity();
-  } else if (!userConsent) {
-    document.getElementById("cookie-card").style.display = "block";
+} else if (!userConsent) {
+    setTimeout(() => {
+      const card = document.getElementById("cookie-card");
+      card.style.display = "block";
+      setTimeout(() => card.classList.add("show"), 20);
+    }, 1000);
   }
 </script>
 
