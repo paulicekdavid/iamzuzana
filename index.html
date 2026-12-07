@@ -49,72 +49,110 @@
 
 <style>
   #cookie-card {
-    display: none;
     position: fixed;
-    bottom: 16px;
-    right: 16px;
-    width: calc(100% - 32px);
-    max-width: 280px;
-    background: #fdfdfd !important;
-    color: #111111 !important;
-    padding: 14px;
-    border-radius: 10px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-    border: 1px solid rgba(0, 0, 0, 0.08);
-    font-family: 'Switzer', -apple-system, BlinkMacSystemFont, sans-serif !important;
-    font-weight: 450 !important;
-    font-size: 12px !important;
-    line-height: 1.4 !important;
-    z-index: 9999;
+    bottom: 20px;
+    left: 20px;
+    z-index: 99999;
+    width: calc(100% - 40px);
+    max-width: 580px;
+
+    background-color: #3BCC8B;
+    border: 1.5px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+    font-family: "Switzer", sans-serif;
     box-sizing: border-box;
-    text-align: left !important;
+  }
+
+  #cookie-card .cookie-inner {
+    padding: 15px 28px 15px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
   }
 
   #cookie-card p {
-    color: #111111 !important;
-    font-size: 12px !important;
-    font-weight: 450 !important;
-    line-height: 1.4 !important;
-    margin: 0 0 10px 0 !important;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #ffffff;
+    text-align: left;
   }
 
-  .cookie-buttons {
+  #cookie-card .cookie-buttons {
     display: flex;
-    gap: 6px;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
   }
 
-  .cookie-btn {
-    flex: 1;
-    padding: 6px 10px;
-    border-radius: 6px;
-    font-family: inherit !important;
-    font-weight: 500 !important;
-    font-size: 11px !important;
-    line-height: 1.2 !important;
+  /* Tlačítko Souhlasím (vlevo, pilulka s bílým rámečkem) */
+  #cookie-card .cookie-btn-accept {
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-family: "Switzer", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1;
+    background-color: #3BCC8B;
+    color: #ffffff;
+    border: 1.5px solid #ffffff;
     cursor: pointer;
-    transition: background 0.15s ease;
-    text-align: center !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    white-space: nowrap;
   }
 
-  .cookie-btn-accept {
-    background: #171717 !important;
-    color: #ffffff !important;
-    border: 1px solid #171717 !important;
+  #cookie-card .cookie-btn-accept:hover {
+    opacity: 0.75;
   }
 
-  .cookie-btn-accept:hover {
-    background: #333333 !important;
+  /* Tlačítko Odmítnout (vpravo, bílý podtržený text) */
+  #cookie-card .cookie-btn-decline {
+    background: transparent;
+    border: none;
+    padding: 8px 0;
+    font-family: "Switzer", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+    white-space: nowrap;
   }
 
-  .cookie-btn-decline {
-    background: #ffffff !important;
-    color: #171717 !important;
-    border: 1px solid #4e4e4e !important;
+  #cookie-card .cookie-btn-decline:hover {
+    opacity: 0.75;
   }
 
-  .cookie-btn-decline:hover {
-    background: #e5e5e5 !important;
-    border: 1px solid #4e4e4e !important;
+  /* Mobilní zobrazení */
+  @media (max-width: 580px) {
+    #cookie-card {
+      bottom: 16px;
+      left: 16px;
+      width: calc(100% - 32px);
+      border-radius: 16px;
+    }
+
+    #cookie-card .cookie-inner {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 18px;
+      gap: 16px;
+    }
+
+    #cookie-card .cookie-buttons {
+      width: 100%;
+      justify-content: flex-start;
+      gap: 24px;
+    }
+
+    #cookie-card .cookie-btn-accept {
+      padding: 13px 24px;
+    }
   }
 </style>
 
@@ -186,7 +224,6 @@
 
         <div class="navbarodkazy">
             <a class="navbar-text" href="kontakt.html">Kontakt</a>
-            <a class="navbar-text" href="o-mne.html">O mně</a>
             <a class="navbar-text" href="https://iamzuzana.cz/">Domů</a>
         </div>
        
@@ -231,7 +268,7 @@
     
     <p class="h2-hero">
 
-Pomáhám ženám cítit se spokojeně a sebevědomě ve svém těle. Věřím, že láska k tělu a zdraví může jít ruku v ruce se sílou, energií a ženskostí. Nabízím osobní tréninky, silové tréninky, individuální tréninky, párové tréninky, funkční trénink, hubnutí, zlepšení kondice, jídelníčky a nutriční poradenství.</h2>
+Pomáhám ženám cítit se spokojeně a sebevědomě ve svém těle. Věřím, že láska k tělu a zdraví může jít ruku v ruce se sílou, energií a ženskostí. <br> <br> Nabízím osobní tréninky, silové tréninky, individuální tréninky, párové tréninky, funkční trénink, hubnutí, zlepšení kondice, jídelníčky a nutriční poradenství.</h2>
 
     </p>
 
@@ -244,7 +281,7 @@ Pomáhám ženám cítit se spokojeně a sebevědomě ve svém těle. Věřím, 
                     </div>
 
                     <div>
-                        <a href="o-mne.html">Víc o mně</a>
+                        <a href="kontakt.html">Domluv si konzultaci zdarma</a>
                     </div>
             
                 </div>
@@ -259,7 +296,26 @@ Pomáhám ženám cítit se spokojeně a sebevědomě ve svém těle. Věřím, 
 
 
 
+<section class="about-section">
+    <div class="about-container">
+        
+        <!-- Textová část -->
+        <div class="about-text-content">
+            <h2 class="section-title">Něco o mně</h2>
+            <p class="about-text">
+                Ahoj, jmenuji se Zuzka, je mi 45 let, mám tři děti a láska k pohybu mě provází celý život. Od jedenácti let jsem vystřídala různé druhy tance, jazz contemporary, street dance, flamenco. <br> <br>
+                Zhruba dvacet let se věnuji józe, osm let napzět jsem se stala certifikovaným instruktorem jógy a pilates a poslední roky se stalo mou obrovskou vášní fitness, které mě vedlo k získání příslušné certifikace.<br><br>
+                Specializuji se na ženy, kterým pomáhám skrze pohyb nalézt lásku k vlastnímu tělu, radost, energii a pozitivní přístup k životu i sobě samým.
+            </p>
+        </div>
 
+        <!-- Obrázková část -->
+        <div class="about-image-container">
+            <img src="IMG_9643.jpg" alt="Zuzana Paulíčková - o mně" class="about-image">
+        </div>
+
+    </div>
+</section>
 
 
 
@@ -351,7 +407,7 @@ Zuzka je naprosto skvělá trenérka! Je plná pozitivní energie a dobré nála
                     </div>
 
                     <div>
-                        <a href="kontakt.html">Kontaktuj mě</a>
+                        <a href="kontakt.html">Domluv si konzultaci zdarma</a>
                     </div>
             
                 </div>
@@ -391,10 +447,7 @@ Zuzka je naprosto skvělá trenérka! Je plná pozitivní energie a dobré nála
                     <div><a href="kontakt.html">Kontakt</a></div>
                 </div>
 
-                <div class="odkaz">
-                    <div><img src="sipka_1.svg" alt="šipka" class="sipka"></div>
-                    <div><a href="o-mne.html">O mně</a></div>
-                </div>
+
 
             </div>
         </div>
@@ -407,13 +460,13 @@ Zuzka je naprosto skvělá trenérka! Je plná pozitivní energie a dobré nála
 
    
 
-<div id="cookie-card">
-  <p>
-    Kliknutím na „Souhlasím“ souhlasíš s ukládáním souborů cookie do tvého zařízení za účelem zlepšení navigace na webu, analýzy jeho využívání a podpory mých marketingových aktivit.
-  </p>
-  <div class="cookie-buttons">
-    <button class="cookie-btn cookie-btn-accept" onclick="handleCookieConsent('accepted')">Souhlasím</button>
-    <button class="cookie-btn cookie-btn-decline" onclick="handleCookieConsent('declined')">Odmítnout</button>
+<div id="cookie-card" style="display: none;">
+  <div class="cookie-inner">
+    <p>Tento web používá soubory cookie</p>
+    <div class="cookie-buttons">
+      <button type="button" class="cookie-btn cookie-btn-accept" onclick="handleCookieConsent('accepted')">Souhlasím</button>
+      <button type="button" class="cookie-btn cookie-btn-decline" onclick="handleCookieConsent('declined')">Odmítnout</button>
+    </div>
   </div>
 </div>
 

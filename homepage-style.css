@@ -91,6 +91,8 @@ h1, .h2-hero {
 
 
 
+
+
 .profile-hero {
   padding: 0px 20px;
   box-sizing: border-box;
@@ -127,6 +129,7 @@ h1, .h2-hero {
   height: auto;
   display: block;
   object-fit: cover;
+  border-radius: 10px;
 }
 
 
@@ -423,3 +426,204 @@ h1, .h2-hero {
   }
 }
 
+
+
+
+
+
+
+
+/* Hlavní sekce O mně */
+.about-section {
+  color: #ffffff;
+  margin-bottom: 300px;
+  margin-top: 250px;
+  display: flex;
+  flex-direction: column;
+  padding: 0 60px;
+}
+
+/* Obal pro flexibilní uspořádání textu a obrázku */
+.about-container {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Textová část */
+.about-text-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 550px;
+}
+
+/* Nadpis odpovídající stylu h2 */
+.about-text-content h2 {
+  font-family: "roc-grotesk-wide", sans-serif;
+  font-weight: 900;
+  font-size: 30px;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+  line-height: 1.1;
+  display: block;
+}
+
+/* Odstavec textu */
+.about-text-content p {
+  color: #ffffff;
+  font-family: "Switzer", sans-serif;
+  font-weight: 450;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Obrázková část */
+.about-image-container {
+  display: flex;
+  justify-content: center;
+  padding-right: 7vw;
+}
+
+.about-image {
+  width: 100%;
+  height: 500px;
+  width: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 10px; /* Zaoblené rohy jako na obrázku */
+}
+
+/* Mobilní zobrazení (podle tvého zadání z obrázků se na mobilu řadí pod sebe) */
+@media (max-width: 768px) {
+  .about-section {
+    height: fit-content;
+    padding: 0px 15px;
+  }
+
+  .about-container {
+    flex-direction: column; /* Text nahoře, obrázek dole */
+    justify-content: center;
+    align-items: center;
+  }
+
+  .about-text-content h2 {
+    font-size: 25px;
+    text-align: center;
+  }
+
+  .about-image-container {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+
+
+
+/* Hlavní sekce O mně */
+.about-section {
+  color: #ffffff;
+  margin-bottom: 300px;
+  margin-top: 250px;
+  display: flex;
+  flex-direction: column;
+  padding: 0 60px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Obal pro flexibilní uspořádání textu a obrázku */
+.about-container {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Roztáhne text úplně doleva a fotku úplně doprava */
+  width: 100%;
+}
+
+/* Textová část - zůstává přesně vlevo */
+.about-text-content {
+  display: flex;
+  flex-direction: column;
+  max-width: 550px;
+}
+
+/* Nadpis odpovídající stylu h2 */
+.about-text-content h2 {
+  font-family: "roc-grotesk-wide", sans-serif;
+  font-weight: 900;
+  font-size: 30px;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+  line-height: 1.1;
+  display: block;
+}
+
+/* Odstavec textu */
+.about-text-content p {
+  color: #ffffff;
+  font-family: "Switzer", sans-serif;
+  font-weight: 450;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Obrázková část - posunutá doprava a zmenšená */
+.about-image-container {
+  display: flex;
+  justify-content: flex-end; /* Zarovná fotku doprava (dál od textu) */
+  padding-right: 10vw; /* Odsazení od pravého okraje obrazovky */
+}
+
+.about-image {
+  width: auto;
+  height: 550px; /* Vynutí větší výšku obrázku */
+  max-width: 100%; /* Pojistka, aby nepřetekl na menších monitorech */
+  display: block;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Mobilní zobrazení */
+@media (max-width: 768px) {
+  .about-section {
+    margin-top: 170px;
+    margin-bottom: 80px;
+    padding: 0 15px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .about-text-content {
+    width: 100%;
+  }
+
+  .about-text-content h2 {
+    font-size: 25px;
+    text-align: center; /* Na mobilu zarovná na střed jen nadpis */
+  }
+
+  .about-image-container {
+    justify-content: center;
+    padding-right: 0;
+    width: 100%;
+  }
+
+  .about-image {
+    width: 100%;
+    max-width: 100%;
+    max-height: none; /* Na mobilu necháme přirozenou výšku podle šířky displeje */
+    height: auto;
+  }
+}
