@@ -2,13 +2,23 @@
 <html lang="cs">
 <head>
 
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5XL9GXWJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
 
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
+  // 1. Výchozí stav před souhlasem uživatele (vše zakázáno)
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+
+  gtag('js', new Date());
+</script>
+
+<!-- Až tady následuje tvůj původní GTM skript -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5XL9GXWJ"></script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -33,7 +43,7 @@
     
     
     
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="hMQZXEIBZhNaZma1ujudWQ" async></script>
+
 
 
 
@@ -505,34 +515,38 @@ Zuzka je super trenérka ! Její cvičení pro mě není jen o pohybu, svalech a
 </div>
 
 <script type="text/javascript">
-  function startClarity() {
-    if (window.clarityStarted) return;
-    window.clarityStarted = true;
+  // Funkce pro spuštění Google Analytics / GTM po souhlasu
+  function startGoogleAnalytics() {
+    if (window.gaStarted) return;
+    window.gaStarted = true;
 
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zkt1g5xoyh");
-
-    window.clarity('consentv2', {
-      ad_Storage: "denied",
-      analytics_Storage: "granted"
+    // Tady se teprve aktivuje GTM / Analytics, když uživatel souhlasil
+    // Příklad pro aktivaci datové vrstvy / souhlasu:
+    gtag('consent', 'update', {
+      'analytics_storage': 'granted'
     });
   }
 
   function handleCookieConsent(choice) {
     localStorage.setItem("cookie_consent", choice);
     document.getElementById("cookie-card").style.display = "none";
+    
     if (choice === "accepted") {
-      startClarity();
+      startGoogleAnalytics();
+    } else {
+      // Pokud odmítne, zajistíme, že zůstane odepřeno
+      gtag('consent', 'update', {
+        'analytics_storage': 'denied'
+      });
     }
   }
 
+  // Zkontrolovat, co uživatel zvolil dříve při načtení stránky
   const userConsent = localStorage.getItem("cookie_consent");
   if (userConsent === "accepted") {
-    startClarity();
-} else if (!userConsent) {
+    startGoogleAnalytics();
+  } else if (!userConsent) {
+    // Pokud ještě nezvolil nic, banner se zdrží a zobrazí se
     setTimeout(() => {
       const card = document.getElementById("cookie-card");
       card.style.display = "block";
